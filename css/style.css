@@ -1,0 +1,111 @@
+/* *{
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+} */
+
+body {
+  margin: 0;
+  border: 0;
+  max-width: fit-content;
+}
+
+/* header y navegacio*/
+.header-container {
+  display: flex;
+  background-color: rgba(154, 11, 11, 1);
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  /*flex-direction: row-reverse;*/
+}
+
+/* TITULO PRINCIPAL */
+h1 {
+  color: darkorange;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+/* NAVEGACION */
+.header-container nav ul {
+  background-color: ;
+  color: rgb(82, 221, 221);
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.nav-menu a {
+  color: rgb(224, 206, 206);
+  text-decoration: none;
+}
+
+.header-container nav ul a:hover {
+  text-decoration: underline;
+  color: rgp(244, 225, 255);
+}
+
+/* CONTENIDO PRINCIPAL */
+.main-container {
+  margin: 16px;
+}
+
+/* CARDS */
+.card-div {
+  display: flex;
+  gap: 16px; 
+}
+
+.card-container {
+  margin: 16px;
+  padding: 16px; }
+
+
+/* CONTENEDORES INDIVIDUALES CARDS */
+.card-container-arbol {
+
+  background-color: #aac0cfff;
+  padding: 16px;
+}
+
+.card-container-bonsain {
+  background-color: #aac0cfff;
+  padding: 16px;
+}
+
+.card-container-joven {
+  background-color: #aac0cfff;
+  padding: 18px;
+}
+
+/* IMG DENTRO DE CARD */
+.card img {
+  width: 100%;
+}
+
+/* EFECTOS HOVER PARA CARDS */
+.card:hover {
+  cursor: pointer;
+  background-color: rgb(232, 242, 242);
+  box-shadow: 0 4px 4px 4px #1111117d;
+}
+
+/* BOTONES */
+.button {
+  background-color: chartreuse;
+  display: flex;
+  border-radius: 16px;
+  padding: 8px 16px;
+}
+
+.card-button-container {
+  display: flex;
+  justify-content:center;
+}
+
+
+
+
+
+
+
